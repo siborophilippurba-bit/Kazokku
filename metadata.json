@@ -1,0 +1,7 @@
+{
+  "name": "KAZOKKU TimeSheet & Billing Mgmt App",
+  "description": "A comprehensive IT talent staffing management platform for KAZOKKU, Indonesian IT staffing agency, featuring contract management, worksheet tracking, client approvals, and automated billing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
